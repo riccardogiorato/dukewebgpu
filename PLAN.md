@@ -330,7 +330,9 @@ This is the acceptance bar the user cares about: **it must feel like a playable 
 | 5 — polish | ⬜ not started | — | |
 
 ## Environment facts (record as discovered)
-- Native binary name: _TBD_
+- Machine: Apple **arm64**, macOS **26.5.1** (Build 25F80)
+- Toolchain present: **CMake 4.3.4**, **Ninja 1.13.2**, **Homebrew** (at `/opt/homebrew`), **git**, **Xcode CLT** at `/Library/Developer/CommandLineTools`
+- Native binary name: _TBD_ (Phase 0 will reveal — likely `build/raze` or `build/Raze`)
 - Working CMake flags (macOS): _TBD_
 - Emscripten version: _TBD_
 - Chrome version: _TBD_
